@@ -1,0 +1,39 @@
+local gui = Instance.new("ScreenGui", game.Players.LocalPlayer.PlayerGui)
+gui.ResetOnSpawn = false
+local frame = Instance.new("Frame", gui)
+local button = Instance.new("TextButton", frame)
+local text1 = Instance.new("TextLabel", frame)
+local text2 = Instance.new("TextLabel", frame)
+
+frame.Size = UDim2.new(0, 300, 0, 200)
+frame.Position = UDim2.new(0, 823, 0, -57)
+frame.Draggable = true
+frame.Active = true
+frame.BackgroundColor3 = Color3.fromRGB(200, 0, 0)
+
+button.Size = UDim2.new(0, 200, 0, 50)
+button.Position = UDim2.new(0, 48, 0, 83)
+button.Draggable = false
+button.Active = true
+button.BackgroundColor3 = Color3.fromRGB(100, 0, 0)
+button.Text = "KICK ALL"
+button.TextSize = 20
+button.TextColor3 = Color3.fromRGB(85, 255, 255)
+
+text1.Size = UDim2.new(0, 300, 0, 200)
+text1.Position = UDim2.new(0, 1, 0, -57)
+text1.Draggable = false
+text1.Active = false
+text1.BackgroundTransparency = 1
+text1.Text = "SLAP BATTLES JESTER KICKER 5000"
+text1.TextSize = 12
+text1.TextColor3 = Color3.fromRGB(85, 255, 255)
+
+text2.Size = UDim2.new(0, 300, 0, 200)
+text2.Position = UDim2.new(0, 1, 0, 70)
+text2.Draggable = false
+text2.Active = false
+text2.BackgroundTransparency = 1
+text2.Text = "MADE BY HAXAREBEST2"
+text2.TextSize = 16
+text2.TextColor3 = Color3.fromRGB(85, 255, 255)
